@@ -1,0 +1,47 @@
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+
+# PHP
+composer.lock
+vendor/
+.env
+.env.local
+.env.*.local
+
+# Database
+*.sql
+!sql/schema.sql
+database.db
+*.sqlite
+
+# Uploads (keep directory structure but ignore files)
+uploads/products/*
+!uploads/products/.gitkeep
+
+# Cache
+*.cache
+.cache/
+
+# Node modules (if any)
+node_modules/
+package-lock.json
+
+# OS generated files
+.htaccess
+.htpasswd
+
+# Temporary files
+tmp/
+temp/
+*.log
